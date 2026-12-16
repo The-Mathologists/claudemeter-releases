@@ -5,6 +5,14 @@
     <link>https://github.com/The-Mathologists/claudemeter-releases</link>
     <language>en</language>
     <item>
+      <title>Version 1.0.3</title>
+      <pubDate>Wed, 16 Dec 2026 22:39:31 GMT</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/The-Mathologists/claudemeter-releases/releases/download/v1.0.3/ClaudeMeter-1.0.3.zip" length="1663662" type="application/octet-stream" sparkle:edSignature="OTwrjN1rHnHV89qhl9UntqtJ2xmQveVTtJpBdg6DFQo5VWQ9pRI4fsljuffvX8ix612Xo/JzoZ7Rcz3S7E1iBw=="/>
+    </item>
+    <item>
       <title>Version 1.0.2</title>
       <pubDate>Tue, 15 Dec 2026 02:22:37 GMT</pubDate>
       <sparkle:version>4</sparkle:version>
